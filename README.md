@@ -1,4 +1,4 @@
-# Hi, I'm John Kinte 👋
+# Hi, I'm John Anyebe 👋
 
 ### AI Engineer | Python Developer
 
