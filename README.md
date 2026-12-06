@@ -1,96 +1,90 @@
 # Hi, I'm John Kinte 👋
 
-### Software Developer | Specializing in AI Engineering
+### AI Engineer | Python Developer
 
-I build practical software and explore how artificial intelligence can solve real-world problems.
+I build practical AI-powered applications and intelligent backend systems using Python, APIs, databases, and applied AI technologies.
 
-My focus is on Python development, backend engineering, and applied AI, particularly applications that combine semantic search, intelligent information retrieval, and useful user experiences.
-
-I'm continuously learning, building projects, and strengthening my software engineering skills through hands-on practice.
+I'm focused on developing useful software, integrating AI capabilities, and strengthening my software engineering skills through hands-on projects.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technical Skills
 
-**Programming Languages**
+**Programming**
 - Python
 - JavaScript
-- HTML5
-- CSS3
+- HTML and CSS
 
 **Backend Development**
 - FastAPI
-- REST APIs
+- REST API development
+- SQLAlchemy
+- SQLite
 
-**AI & Machine Learning**
-- Sentence Transformers
-- Text Embeddings
-- Semantic Search
-- Vector Similarity Search
+**AI & NLP**
+- Google Gemini API
+- Microsoft Presidio
+- spaCy
+- PII detection and text redaction
+- Applied AI integration
 
-**Databases & Developer Tools**
-- PostgreSQL
-- pgvector
-- Git & GitHub
+**Tools**
+- Git and GitHub
 - Linux
+- Swagger / OpenAPI
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 [Never-Forget](https://github.com/kinte1/never-forget)
+### 1. OmniTask AI
 
-An AI-powered personal memory and productivity assistant designed to help users save important information, retrieve memories through natural-language search, and manage reminders.
+[View Repository](https://github.com/kinte1/omnitask-ai)
 
-**Key features and areas of development:**
+An AI-powered task execution REST API built with Python and FastAPI, integrating Google Gemini to process task instructions and generate results.
 
-- Python and FastAPI backend development.
-- Semantic memory search using text embeddings.
-- Persistent memory storage and retrieval.
-- Reminder management and completed-reminder archiving.
-- Development toward an intelligent personal assistant for organizing everyday information and tasks.
+**Key features:**
+- Task creation, retrieval, updating, and deletion.
+- AI-powered task execution using Google Gemini.
+- Persistent task storage with SQLAlchemy and SQLite.
+- API validation and error handling.
+- Interactive API documentation with Swagger UI.
 
-**Focus:** Applied AI, semantic search, backend engineering, and practical problem-solving.
-### 🤝 [AskDuka](https://github.com/nnamanimerit94/askduka)
+**Technologies:** Python, FastAPI, SQLAlchemy, SQLite, Google Gemini.
 
-A collaborative project focused on helping businesses retrieve relevant information through AI-powered search.
+### 2. GuardRail AI
 
-**My contribution:**
-- Working on the retrieval component.
-- Using text embeddings and vector similarity search.
-- Working with PostgreSQL and pgvector.
-- Writing and running tests for retrieval functionality.
+[View Repository](https://github.com/kinte1/guardrail-ai)
 
-**Focus:** Information retrieval, embeddings, vector search, and collaborative software development.
+A local-first PII detection and redaction API designed to identify sensitive information and replace it with secure placeholders.
 
-### 🎵 [MusicHub](https://github.com/kinte1/music-hub)
+**Key features:**
+- Personally identifiable information detection.
+- Sensitive text redaction.
+- Placeholder-based restoration.
+- Input validation and error handling.
+- SQLite-backed metrics and dashboard.
 
-A browser-based music player built using HTML, CSS, and JavaScript.
-
-**Key areas of development:**
-- Interactive user interface development.
-- JavaScript-based audio playback functionality.
-- Music navigation and playback controls.
-
-**Focus:** Frontend development, JavaScript, and user experience.
+**Technologies:** Python, FastAPI, Microsoft Presidio, spaCy, SQLite.
 
 ---
 
-## 🎯 What I'm Working Toward
+## 🎯 Current Focus
 
-- Building reliable software with Python.
-- Developing practical AI-powered applications.
-- Understanding how AI models, embeddings, and retrieval systems work.
-- Improving API design, testing, debugging, and documentation.
-- Building projects that demonstrate real engineering skills.
+- Building practical AI-powered applications.
+- Improving Python and backend engineering skills.
+- Developing reliable REST APIs.
+- Learning applied AI and natural language processing.
+- Writing maintainable, tested, and well-documented software.
 
 ---
 
 ## 🤝 Let's Connect
 
 - **GitHub:** [@kinte1](https://github.com/kinte1)
+- **Location:** Lagos, Nigeria
 
-I'm open to learning opportunities, collaboration, and projects that help me grow as a software developer specializing in AI.
+I'm open to learning opportunities, collaboration, and opportunities to grow as an AI Engineer.
 
 ---
 
